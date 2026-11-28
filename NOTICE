@@ -1,0 +1,4 @@
+Qianjun-line collection notice (微筑, weizhu)
+Upstream: https://github.com/Meituan-Dianping/mpvue (dormant since Mar 2022)
+License: MIT, preserved as-is. Original README archived at docs/README-upstream.md.
+This repository preserves the code without rewriting; interfaces stay frozen.
